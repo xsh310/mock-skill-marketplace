@@ -1,0 +1,15 @@
+{
+  "name": "mock-skill-marketplace",
+  "description": "Mock marketplace for validating the UC skill sync job.",
+  "owner": {
+    "name": "Xiang Shen"
+  },
+  "plugins": [
+    {
+      "name": "demo-plugin",
+      "source": "./demo-plugin/.claude",
+      "category": "development",
+      "description": "Dummy plugin whose skills exercise the sync job's create/update paths."
+    }
+  ]
+}
