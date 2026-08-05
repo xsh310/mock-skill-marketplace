@@ -1,13 +1,13 @@
 ---
 name: mock-alpha
-description: VERSION ONE - mock skill used to validate that a git commit propagates to the UC skill on the next sync run.
+description: VERSION TWO - edited in a second commit; if the sync job works, this text replaces version one on the UC skill.
 ---
 
 # Mock Alpha
 
-Dummy skill. This file's content is edited in a follow-up commit so the sync job's
-bundle hash changes and the skill must be re-published.
+Dummy skill. This file's content was edited so the sync job's bundle hash changes
+and the skill must be re-published.
 
 ## Version
 
-This is version one.
+This is version two. The body changed as well as the frontmatter description.
